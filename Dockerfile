@@ -1,4 +1,4 @@
-FROM ghcr.io/borgmatic-collective/borgmatic:2.2.1
+FROM ghcr.io/borgmatic-collective/borgmatic:2.2.2
 
 RUN set -x \
   && apk del --no-cache postgresql-client \
